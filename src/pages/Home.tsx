@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import { publicUrl } from '../lib/publicUrl'
 
 const destinations = [
   {
@@ -25,7 +26,7 @@ export function Home() {
         {/* Dominant atmosphere — full-bleed library plane */}
         <div className="absolute inset-0">
           <img
-            src="/images/hero.jpg"
+            src={publicUrl('images/hero.jpg')}
             alt=""
             className="animate-drift h-full w-full scale-105 object-cover object-center"
           />
@@ -68,7 +69,7 @@ export function Home() {
           }}
         >
           <img
-            src="/images/portrait.jpeg"
+            src={publicUrl('images/portrait.jpeg')}
             alt="Portrait de Hilarry Harris"
             className="animate-veil h-full w-full object-cover object-[center_12%]"
           />

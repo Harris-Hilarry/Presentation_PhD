@@ -5,9 +5,12 @@ import { Home } from './pages/Home'
 import { Photos } from './pages/Photos'
 import { Travaux } from './pages/Travaux'
 
+/** Vite BASE_URL always ends with `/`; React Router basename must not. */
+const basename = import.meta.env.BASE_URL.replace(/\/$/, '')
+
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={basename}>
       <Routes>
         <Route element={<Layout />}>
           <Route index element={<Home />} />
