@@ -13,9 +13,9 @@ Après merge sur `main` et déploiement Actions :
 | CV | https://harris-hilarry.github.io/Presentation_PhD/cv |
 | Travaux | https://harris-hilarry.github.io/Presentation_PhD/travaux |
 
-Le déploiement part de `main` via le workflow [`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-pages.yml).
+Le déploiement part de `main` via le workflow [`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-pages.yml) : build Vite, puis publication sur la branche **`web`** (source Pages actuelle du dépôt).
 
-**Réglage dépôt (une fois)** : Settings → Pages → Source = **GitHub Actions** (pas la branche `web` / legacy static).
+**Réglage Pages** : Settings → Pages → Deploy from a branch → branche **`web`** / dossier `/` (root).
 
 ## Démarrer en local
 
