@@ -18,7 +18,7 @@ export function PageStub({ title, description }: PageStubProps) {
       />
       <div className="relative mx-auto max-w-3xl px-5 py-16 sm:px-8 sm:py-24">
         <p className="animate-rise text-xs uppercase tracking-[0.22em] text-sand">
-          Bientôt disponible
+          Coming soon
         </p>
         <h1 className="animate-rise delay-1 mt-4 font-display text-4xl font-semibold tracking-tight text-paper sm:text-5xl">
           {title}
@@ -30,7 +30,7 @@ export function PageStub({ title, description }: PageStubProps) {
           to="/"
           className="animate-rise delay-3 mt-10 inline-flex items-center gap-2 border-b border-sand/60 pb-1 text-sm text-paper transition-colors hover:border-sand hover:text-sand"
         >
-          ← Retour à l&apos;accueil
+          ← Back to home
         </Link>
       </div>
     </section>

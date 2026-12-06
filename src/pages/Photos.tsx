@@ -15,14 +15,14 @@ export function Photos() {
         />
         <div className="relative mx-auto max-w-6xl px-5 py-16 sm:px-8 sm:py-20">
           <p className="animate-fade text-xs uppercase tracking-[0.22em] text-sand">
-            Galerie
+            Gallery
           </p>
           <h1 className="animate-rise delay-1 mt-4 max-w-2xl font-display text-4xl font-semibold tracking-tight text-paper sm:text-5xl">
             Photos
           </h1>
           <p className="animate-rise delay-2 mt-5 max-w-xl text-base leading-relaxed text-paper/75 sm:text-lg">
-            Quelques images du parcours — rencontres scientifiques, portraits et
-            moments qui jalonnent le chemin.
+            A few images from the journey — scientific meetings, portraits, and
+            moments along the way.
           </p>
         </div>
       </section>
@@ -49,7 +49,7 @@ export function Photos() {
                       {photo.date}
                       {photo.captionIsPlaceholder ? (
                         <span className="ml-2 tracking-normal text-ink-soft/55 normal-case">
-                          · légende éditable
+                          · editable caption
                         </span>
                       ) : null}
                     </p>
@@ -66,8 +66,8 @@ export function Photos() {
           </ul>
 
           <p className="mt-16 text-sm text-ink-soft/70 sm:mt-20">
-            Les légendes se complètent au fil du temps — dates et occasions
-            exactes peuvent être mises à jour dans{' '}
+            Captions improve over time — exact dates and occasions can be updated
+            in{' '}
             <code className="rounded bg-mist px-1.5 py-0.5 text-xs text-ink">
               src/data/photos.ts
             </code>
@@ -78,7 +78,7 @@ export function Photos() {
             to="/"
             className="mt-8 inline-flex items-center gap-2 border-b border-teal/40 pb-1 text-sm text-ink transition-colors hover:border-teal hover:text-teal-deep"
           >
-            ← Retour à l&apos;accueil
+            ← Back to home
           </Link>
         </div>
       </section>

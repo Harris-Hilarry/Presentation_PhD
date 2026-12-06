@@ -5,7 +5,7 @@ function PlaceholderMark({ show }: { show?: boolean }) {
   if (!show) return null
   return (
     <span className="ml-2 text-[0.7rem] font-sans tracking-normal text-ink-soft/55 normal-case">
-      · éditable
+      · editable
     </span>
   )
 }
@@ -26,14 +26,14 @@ export function Cv() {
         />
         <div className="relative mx-auto max-w-6xl px-5 py-16 sm:px-8 sm:py-20">
           <p className="animate-fade text-xs uppercase tracking-[0.22em] text-sand">
-            Curriculum vitæ
+            Curriculum vitae
           </p>
           <h1 className="animate-rise delay-1 mt-4 max-w-2xl font-display text-4xl font-semibold tracking-tight text-paper sm:text-5xl">
             CV
           </h1>
           <p className="animate-rise delay-2 mt-5 max-w-xl text-base leading-relaxed text-paper/75 sm:text-lg">
-            Parcours académique, expériences et compétences de{' '}
-            {contact.fullName} — chercheur en formation doctorale.
+            Academic background, experience, and skills of {contact.fullName} —
+            doctoral researcher in training.
           </p>
         </div>
       </section>
@@ -55,7 +55,7 @@ export function Cv() {
             <dl className="mt-8 grid gap-6 border-t border-ink/10 pt-6 sm:grid-cols-2 lg:grid-cols-3">
               <div>
                 <dt className="text-xs uppercase tracking-[0.18em] text-ink-soft/70">
-                  E-mail
+                  Email
                 </dt>
                 <dd className="mt-2">
                   <a
@@ -68,13 +68,13 @@ export function Cv() {
               </div>
               <div>
                 <dt className="text-xs uppercase tracking-[0.18em] text-ink-soft/70">
-                  Téléphone
+                  Phone
                 </dt>
                 <dd className="mt-2 text-ink">{contact.phone}</dd>
               </div>
               <div>
                 <dt className="text-xs uppercase tracking-[0.18em] text-ink-soft/70">
-                  Localisation
+                  Location
                 </dt>
                 <dd className="mt-2 text-ink">{contact.location}</dd>
               </div>
@@ -97,10 +97,10 @@ export function Cv() {
             ) : null}
           </div>
 
-          {/* Éducation */}
+          {/* Education */}
           <div className="animate-rise delay-2">
             <h2 className="font-display text-2xl font-semibold tracking-tight text-ink sm:text-3xl">
-              Éducation
+              Education
             </h2>
             <ul className="mt-8 space-y-10 border-t border-ink/10 pt-8">
               {education.map((item) => (
@@ -125,10 +125,10 @@ export function Cv() {
             </ul>
           </div>
 
-          {/* Expérience professionnelle */}
+          {/* Experience */}
           <div>
             <h2 className="font-display text-2xl font-semibold tracking-tight text-ink sm:text-3xl">
-              Expérience professionnelle
+              Experience
             </h2>
             <ul className="mt-8 space-y-12 border-t border-ink/10 pt-8">
               {experience.map((item) => (
@@ -166,10 +166,10 @@ export function Cv() {
             </ul>
           </div>
 
-          {/* Centres d’intérêt */}
+          {/* Interests */}
           <div>
             <h2 className="font-display text-2xl font-semibold tracking-tight text-ink sm:text-3xl">
-              Centres d&apos;intérêt
+              Interests
             </h2>
             <ul className="mt-8 grid gap-8 border-t border-ink/10 pt-8 sm:grid-cols-2 lg:grid-cols-3">
               {interests.map((item) => (
@@ -186,10 +186,10 @@ export function Cv() {
             </ul>
           </div>
 
-          {/* Langues */}
+          {/* Languages */}
           <div>
             <h2 className="font-display text-2xl font-semibold tracking-tight text-ink sm:text-3xl">
-              Langues
+              Languages
             </h2>
             <ul className="mt-8 divide-y divide-ink/10 border-t border-ink/10">
               {languages.map((item) => (
@@ -232,8 +232,8 @@ export function Cv() {
           </div>
 
           <p className="text-sm text-ink-soft/70">
-            Les rubriques se complètent au fil du temps — dates, coordonnées et
-            intitulés exacts peuvent être mis à jour dans{' '}
+            Sections improve over time — dates, contact details, and exact titles
+            can be updated in{' '}
             <code className="rounded bg-mist px-1.5 py-0.5 text-xs text-ink">
               src/data/cv.ts
             </code>
@@ -244,7 +244,7 @@ export function Cv() {
             to="/"
             className="inline-flex items-center gap-2 border-b border-teal/40 pb-1 text-sm text-ink transition-colors hover:border-teal hover:text-teal-deep"
           >
-            ← Retour à l&apos;accueil
+            ← Back to home
           </Link>
         </div>
       </section>

@@ -1,9 +1,8 @@
 /**
- * Contenu éditable de la page CV.
+ * Editable CV page content.
  *
- * Remplacez les textes marqués `isPlaceholder: true` (ou les champs
- * « À préciser ») par les informations réelles — dates, établissements,
- * intitulés de postes, coordonnées, etc.
+ * Replace texts marked `isPlaceholder: true` (or “To confirm” fields)
+ * with real information — dates, institutions, job titles, contact details, etc.
  */
 
 export type CvContact = {
@@ -68,18 +67,18 @@ export type CvData = {
 export const cv: CvData = {
   contact: {
     fullName: 'Andrimamitiana Hilarry Harris',
-    title: 'Doctorant en science des matériaux',
-    // ÉDITABLE — coordonnées provisoires
+    title: 'PhD candidate in materials science',
+    // EDITABLE — provisional contact details
     email: 'hilarry.harris@exemple.fr',
     phone: '+33 6 00 00 00 00',
     location: 'Nancy, France',
     links: [
       {
-        label: 'ORCID (à renseigner)',
+        label: 'ORCID (to fill in)',
         href: 'https://orcid.org/',
       },
       {
-        label: 'LinkedIn (à renseigner)',
+        label: 'LinkedIn (to fill in)',
         href: 'https://www.linkedin.com/',
       },
     ],
@@ -89,30 +88,30 @@ export const cv: CvData = {
   education: [
     {
       id: 'phd-ijl',
-      degree: 'Doctorat en science des matériaux',
+      degree: 'PhD in materials science',
       institution: 'Institut Jean Lamour — Université de Lorraine',
-      // ÉDITABLE — années exactes à confirmer
-      period: 'En cours',
+      // EDITABLE — exact years to confirm
+      period: 'In progress',
       details:
-        'Modélisation multi-physique des transformations de phase dans les aciers Fe-C-Mn (approche champ de phase / grand potentiel CALPHAD).',
+        'Multi-physics modeling of phase transformations in Fe-C-Mn steels (phase-field / CALPHAD grand-potential approach).',
       isPlaceholder: true,
     },
     {
       id: 'master-materials',
-      degree: 'Master en science des matériaux',
+      degree: 'Master’s in materials science',
       institution: 'Université de Lorraine',
-      period: 'À préciser',
+      period: 'To confirm',
       details:
-        'Spécialisation en métallurgie physique, thermodynamique et simulation numérique des microstructures.',
+        'Specialization in physical metallurgy, thermodynamics, and numerical simulation of microstructures.',
       isPlaceholder: true,
     },
     {
       id: 'licence-sciences',
-      degree: 'Licence en sciences physiques / matériaux',
-      institution: 'À préciser',
-      period: 'À préciser',
+      degree: 'Bachelor’s in physical sciences / materials',
+      institution: 'To confirm',
+      period: 'To confirm',
       details:
-        'Formation fondamentale en physique de la matière condensée et en chimie des solides.',
+        'Foundational training in condensed-matter physics and solid-state chemistry.',
       isPlaceholder: true,
     },
   ],
@@ -120,28 +119,28 @@ export const cv: CvData = {
   experience: [
     {
       id: 'phd-research',
-      role: 'Doctorant — chercheur en formation',
+      role: 'PhD candidate — researcher in training',
       organization: 'Institut Jean Lamour, Université de Lorraine',
-      period: 'En cours',
+      period: 'In progress',
       description:
-        'Recherche sur la croissance de la ferrite et les propriétés d’interface dans les aciers, avec présentation de résultats en congrès (Matériaux, DIFsol).',
+        'Research on ferrite growth and interface properties in steels, with results presented at conferences (Matériaux, DIFsol).',
       highlights: [
-        'Modélisation champ de phase de la croissance de la ferrite dans les aciers Fe-C-Mn',
-        'Poster « Phase Field Modeling of Ferrite Growth… » — Congrès Matériaux 2022 (Lille)',
-        'Poster sur l’anisotropie des propriétés d’interface (transformation austénite–ferrite) — journée DIFsol',
-        'Échange / collaboration — Leibniz-IWT, Brême',
+        'Phase-field modeling of ferrite growth in Fe-C-Mn steels',
+        'Poster “Phase Field Modeling of Ferrite Growth…” — Matériaux 2022 congress (Lille)',
+        'Poster on anisotropy of interface properties (austenite–ferrite transformation) — DIFsol day',
+        'Exchange / collaboration — Leibniz-IWT, Bremen',
       ],
       isPlaceholder: true,
     },
     {
       id: 'teaching-assist',
-      role: 'Encadrement / enseignement (si applicable)',
+      role: 'Teaching / mentoring (if applicable)',
       organization: 'Université de Lorraine',
-      period: 'À préciser',
+      period: 'To confirm',
       description:
-        'Placeholder — remplacez par TD, TP, tutorat ou encadrement d’étudiants si pertinent.',
+        'Placeholder — replace with tutorials, labs, tutoring, or student mentoring if relevant.',
       highlights: [
-        'Exemple : travaux dirigés en métallurgie ou simulation numérique',
+        'Example: tutorials in metallurgy or numerical simulation',
       ],
       isPlaceholder: true,
     },
@@ -150,23 +149,23 @@ export const cv: CvData = {
   interests: [
     {
       id: 'research-methods',
-      label: 'Modélisation numérique',
+      label: 'Numerical modeling',
       detail:
-        'Approches champ de phase, couplage CALPHAD et simulation de microstructures.',
+        'Phase-field approaches, CALPHAD coupling, and microstructure simulation.',
       isPlaceholder: true,
     },
     {
       id: 'scientific-exchange',
-      label: 'Échanges scientifiques',
+      label: 'Scientific exchange',
       detail:
-        'Congrès, journées thématiques et collaborations internationales (ex. Leibniz-IWT).',
+        'Conferences, thematic days, and international collaborations (e.g. Leibniz-IWT).',
       isPlaceholder: true,
     },
     {
       id: 'photography',
-      label: 'Photographie',
+      label: 'Photography',
       detail:
-        'Portraits et archives visuelles du parcours académique (voir la page Photos).',
+        'Portraits and visual archives from the academic path (see the Photos page).',
       isPlaceholder: true,
     },
   ],
@@ -174,20 +173,20 @@ export const cv: CvData = {
   languages: [
     {
       id: 'fr',
-      language: 'Français',
-      level: 'Courant / langue de travail',
+      language: 'French',
+      level: 'Fluent / working language',
       isPlaceholder: true,
     },
     {
       id: 'en',
-      language: 'Anglais',
-      level: 'Professionnel (écrit scientifique, présentations)',
+      language: 'English',
+      level: 'Professional (scientific writing, presentations)',
       isPlaceholder: true,
     },
     {
       id: 'mg',
-      language: 'Malgache',
-      level: 'Langue maternelle (à confirmer)',
+      language: 'Malagasy',
+      level: 'Native language (to confirm)',
       isPlaceholder: true,
     },
   ],
@@ -195,31 +194,31 @@ export const cv: CvData = {
   skills: [
     {
       id: 'materials',
-      category: 'Science des matériaux',
+      category: 'Materials science',
       items: [
-        'Transformations de phase (austénite–ferrite)',
-        'Thermodynamique / CALPHAD',
-        'Métallurgie des aciers Fe-C-Mn',
+        'Phase transformations (austenite–ferrite)',
+        'Thermodynamics / CALPHAD',
+        'Metallurgy of Fe-C-Mn steels',
       ],
       isPlaceholder: true,
     },
     {
       id: 'numerical',
-      category: 'Simulation & calcul',
+      category: 'Simulation & computing',
       items: [
-        'Modélisation champ de phase',
-        'Approche grand potentiel',
-        'Analyse de microstructures',
+        'Phase-field modeling',
+        'Grand-potential approach',
+        'Microstructure analysis',
       ],
       isPlaceholder: true,
     },
     {
       id: 'tools',
-      category: 'Outils',
+      category: 'Tools',
       items: [
-        'Python / scripts scientifiques',
-        'Suite bureautique & LaTeX',
-        'Présentation de posters et articles',
+        'Python / scientific scripting',
+        'Office suite & LaTeX',
+        'Poster and paper presentation',
       ],
       isPlaceholder: true,
     },
