@@ -5,17 +5,18 @@ on:
     branches: [main]
   workflow_dispatch:
 
+# Publish the Vite build to the `web` branch, which is the current Pages source
+# (Settings → Pages → Deploy from a branch → web). Build succeeds with Actions
+# artifact deploy only after switching Source to "GitHub Actions".
 permissions:
-  contents: read
-  pages: write
-  id-token: write
+  contents: write
 
 concurrency:
   group: pages
   cancel-in-progress: true
 
 jobs:
-  build:
+  deploy:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -33,21 +34,14 @@ jobs:
       - name: Build
         run: npm run build
         env:
-          # Explicit for clarity; vite.config also defaults to this on build.
           VITE_BASE_PATH: /Presentation_PhD/
 
-      - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
+      - name: Deploy to web branch
+        uses: peaceiris/actions-gh-pages@v4
         with:
-          path: dist
-
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./dist
+          publish_branch: web
+          force_orphan: true
+          # Ensures GitHub Pages does not run Jekyll on the SPA build.
+          enable_jekyll: false
