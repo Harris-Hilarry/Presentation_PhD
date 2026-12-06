@@ -4,7 +4,7 @@ import { photos } from '../data/photos'
 export function Photos() {
   return (
     <>
-      <section className="relative overflow-hidden bg-ink pt-24 text-paper">
+      <section className="relative min-h-[42svh] overflow-hidden bg-ink pt-24 text-paper">
         <div
           className="pointer-events-none absolute inset-0 opacity-40"
           style={{
@@ -33,13 +33,7 @@ export function Photos() {
             {photos.map((photo, index) => (
               <li
                 key={photo.id}
-                className={[
-                  'animate-rise',
-                  index === 0 ? 'delay-1' : 'delay-2',
-                  index % 2 === 1 ? 'lg:mt-16' : '',
-                ]
-                  .filter(Boolean)
-                  .join(' ')}
+                className={index % 2 === 1 ? 'lg:mt-16' : undefined}
               >
                 <figure>
                   <div className="overflow-hidden bg-fog">

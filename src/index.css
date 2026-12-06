@@ -89,19 +89,19 @@
 }
 
 .animate-rise {
-  animation: rise-in 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: rise-in 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }
 
 .animate-fade {
-  animation: fade-in 1.1s ease both;
+  animation: fade-in 1.1s ease forwards;
 }
 
 .animate-drift {
-  animation: drift 18s ease-out both;
+  animation: drift 18s ease-out forwards;
 }
 
 .animate-veil {
-  animation: veil-in 1.4s cubic-bezier(0.22, 1, 0.36, 1) 0.18s both;
+  animation: veil-in 1.4s cubic-bezier(0.22, 1, 0.36, 1) 0.18s forwards;
 }
 
 .delay-1 {
@@ -122,5 +122,7 @@
   .animate-drift,
   .animate-veil {
     animation: none;
+    opacity: 1;
+    transform: none;
   }
 }
