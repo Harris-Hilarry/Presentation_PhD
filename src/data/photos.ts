@@ -8,6 +8,9 @@
  * Assets exclus volontairement :
  * - public/favicon.svg — chrome du site
  * - public/images/hero.jpg — atmosphère bibliothèque du hero (pas une photo personnelle)
+ *
+ * Fichier image renommé pour URL ASCII :
+ * - public/images/materiaux.jpg (anciennement « matériaux.jpg »)
  */
 export type Photo = {
   id: string
@@ -34,6 +37,28 @@ export const photos: Photo[] = [
     occasion: 'Journée DIFsol — présentation de poster',
     description:
       'Devant le poster « Effect of Anisotropy of Interface Properties on the Austenite-Ferrite Transformation » (Institut Jean Lamour, Université de Lorraine).',
+    captionIsPlaceholder: true,
+  },
+  {
+    id: 'materiaux-2022',
+    src: '/images/materiaux.jpg',
+    alt: 'Hilarry Harris devant son poster au congrès Matériaux 2022 à Lille',
+    // ÉDITABLE — badge « MATÉRIAUX 2022 · LILLE » ; date jour/mois à préciser
+    date: '2022',
+    occasion: 'Congrès Matériaux 2022 — Lille',
+    description:
+      'Présentation du poster « Phase Field Modeling of Ferrite Growth in Fe-C-Mn Steels: A CALPHAD-Based Grand-Potential Approach » (Institut Jean Lamour, Université de Lorraine).',
+    captionIsPlaceholder: true,
+  },
+  {
+    id: 'bremen-iwt',
+    src: '/images/bremen.jpeg',
+    alt: 'Photo de groupe devant le Leibniz-IWT à Brême',
+    // ÉDITABLE — date exacte inconnue (pas d’EXIF exploitable)
+    date: 'À préciser',
+    occasion: 'Visite / collaboration — Leibniz-IWT, Brême',
+    description:
+      'Photo de groupe devant l’entrée du Leibniz-Institut für Werkstofforientierte Technologien (IWT) à Brême.',
     captionIsPlaceholder: true,
   },
   {
