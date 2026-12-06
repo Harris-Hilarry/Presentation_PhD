@@ -5,17 +5,17 @@ const destinations = [
   {
     to: '/cv',
     label: 'CV',
-    hint: 'Parcours et formations',
+    hint: 'Background and training',
   },
   {
     to: '/travaux',
-    label: 'Travaux',
-    hint: 'Recherche et projets',
+    label: 'Research',
+    hint: 'Projects and publications',
   },
   {
     to: '/photos',
     label: 'Photos',
-    hint: 'Moments et regards',
+    hint: 'Moments and views',
   },
 ] as const
 
@@ -70,7 +70,7 @@ export function Home() {
         >
           <img
             src={publicUrl('images/portrait.jpeg')}
-            alt="Portrait de Hilarry Harris"
+            alt="Portrait of Hilarry Harris"
             className="animate-veil h-full w-full object-cover object-[center_12%]"
           />
         </div>
@@ -94,12 +94,12 @@ export function Home() {
               Hilarry Harris
             </h1>
             <p className="animate-rise delay-2 mt-6 max-w-lg text-base leading-relaxed text-paper/80 sm:text-lg">
-              Chercheur en formation doctorale. Ce site rassemble, au fil du
-              temps, mon parcours, mes travaux et quelques images du chemin.
+              Doctoral researcher in training. This site gathers, over time, my
+              background, research, and a few images from the path.
             </p>
 
             <nav
-              aria-label="Explorer le site"
+              aria-label="Explore the site"
               className="animate-rise delay-3 mt-10 flex flex-wrap items-end gap-x-8 gap-y-4"
             >
               {destinations.map((item) => (
@@ -125,20 +125,19 @@ export function Home() {
         <div className="mx-auto grid max-w-6xl gap-10 px-5 py-16 sm:px-8 sm:py-24 lg:grid-cols-[1fr_1.1fr] lg:gap-16">
           <div>
             <h2 className="font-display text-3xl font-semibold tracking-tight text-ink sm:text-4xl">
-              Une présence en construction
+              A presence in progress
             </h2>
           </div>
           <div className="space-y-5 text-base leading-relaxed text-ink-soft sm:text-lg">
             <p>
-              Bienvenue. Je suis Andrimamitiana Hilarry Harris — Hilarry pour
-              faire simple. J&apos;explore des questions de recherche avec
-              curiosité et rigueur, et je documente ici ce qui mûrit : idées,
-              écrits, et fragments visuels.
+              Welcome. I am Andrimamitiana Hilarry Harris — Hilarry for short. I
+              explore research questions with curiosity and care, and I document
+              here what takes shape: ideas, writing, and visual fragments.
             </p>
             <p>
-              Les pages CV, Travaux et Photos s&apos;enrichiront progressivement.
-              En attendant, naviguez librement : chaque section est déjà
-              accessible et prête à accueillir le contenu à venir.
+              The CV, Research, and Photos pages will grow over time. In the
+              meantime, explore freely: each section is already open and ready
+              for content to come.
             </p>
           </div>
         </div>

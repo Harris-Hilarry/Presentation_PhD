@@ -1,9 +1,9 @@
 import { NavLink, Outlet, useLocation } from 'react-router-dom'
 
 const navItems = [
-  { to: '/', label: 'Accueil', end: true },
+  { to: '/', label: 'Home', end: true },
   { to: '/cv', label: 'CV' },
-  { to: '/travaux', label: 'Travaux' },
+  { to: '/travaux', label: 'Research' },
   { to: '/photos', label: 'Photos' },
 ] as const
 
@@ -31,7 +31,7 @@ export function Layout() {
           >
             Hilarry Harris
           </NavLink>
-          <nav aria-label="Navigation principale">
+          <nav aria-label="Main navigation">
             <ul className="flex items-center gap-1 sm:gap-2">
               {navItems.map((item) => (
                 <li key={item.to}>
