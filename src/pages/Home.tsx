@@ -22,9 +22,26 @@ export function Home() {
   return (
     <>
       <section className="relative min-h-svh overflow-hidden bg-ink">
-        {/* Atmospheric field — one continuous plane behind text + portrait */}
+        {/* Mobile: portrait as full-bleed visual plane */}
+        <div className="absolute inset-0 lg:hidden">
+          <img
+            src="/images/portrait.jpeg"
+            alt=""
+            className="animate-drift h-full w-full object-cover object-[center_12%]"
+          />
+          <div
+            className="absolute inset-0"
+            style={{
+              background:
+                'linear-gradient(180deg, rgba(13,26,31,0.55) 0%, rgba(20,37,43,0.45) 38%, rgba(20,37,43,0.92) 72%, rgba(13,26,31,0.98) 100%)',
+            }}
+            aria-hidden
+          />
+        </div>
+
+        {/* Desktop atmosphere behind the split composition */}
         <div
-          className="absolute inset-0"
+          className="absolute inset-0 hidden lg:block"
           style={{
             background:
               'radial-gradient(ellipse 80% 60% at 15% 80%, rgba(31,111,91,0.28), transparent 55%), linear-gradient(160deg, #0d1a1f 0%, #14252b 45%, #1a3038 100%)',
@@ -32,7 +49,7 @@ export function Home() {
           aria-hidden
         />
         <div
-          className="absolute inset-0 opacity-[0.14]"
+          className="absolute inset-0 hidden opacity-[0.14] lg:block"
           style={{
             backgroundImage:
               'radial-gradient(circle at 1px 1px, rgba(232,240,236,0.45) 1px, transparent 0)',
@@ -75,24 +92,15 @@ export function Home() {
             </nav>
           </div>
 
-          {/* Dominant portrait plane — edge flush, no card chrome */}
-          <div className="relative min-h-[52vh] w-full lg:min-h-svh">
+          {/* Desktop: dominant portrait plane — edge flush, no card chrome */}
+          <div className="relative hidden min-h-svh w-full lg:block">
             <img
               src="/images/portrait.jpeg"
               alt="Portrait de Hilarry Harris"
-              className="animate-drift absolute inset-0 h-full w-full object-cover object-[center_18%] lg:object-[center_12%]"
-            />
-            {/* Soft blends so text + portrait read as one composition */}
-            <div
-              className="pointer-events-none absolute inset-x-0 bottom-0 h-2/5 lg:hidden"
-              style={{
-                background:
-                  'linear-gradient(to top, rgba(20,37,43,0.92) 0%, rgba(20,37,43,0.35) 55%, transparent 100%)',
-              }}
-              aria-hidden
+              className="animate-drift absolute inset-0 h-full w-full object-cover object-[center_12%]"
             />
             <div
-              className="pointer-events-none absolute inset-y-0 left-0 hidden w-[42%] bg-gradient-to-r from-ink via-ink/45 to-transparent lg:block"
+              className="pointer-events-none absolute inset-y-0 left-0 w-[42%] bg-gradient-to-r from-ink via-ink/45 to-transparent"
               aria-hidden
             />
           </div>
