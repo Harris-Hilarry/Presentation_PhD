@@ -22,44 +22,70 @@ export function Home() {
   return (
     <>
       <section className="relative min-h-svh overflow-hidden bg-ink">
-        {/* Mobile: portrait as full-bleed visual plane */}
-        <div className="absolute inset-0 lg:hidden">
+        {/* Dominant atmosphere — full-bleed library plane */}
+        <div className="absolute inset-0">
           <img
-            src="/images/portrait.jpeg"
+            src="/images/hero.jpg"
             alt=""
-            className="animate-drift h-full w-full object-cover object-[center_12%]"
+            className="animate-drift h-full w-full scale-105 object-cover object-center"
           />
           <div
             className="absolute inset-0"
             style={{
               background:
-                'linear-gradient(180deg, rgba(13,26,31,0.55) 0%, rgba(20,37,43,0.45) 38%, rgba(20,37,43,0.92) 72%, rgba(13,26,31,0.98) 100%)',
+                'linear-gradient(105deg, rgba(13,26,31,0.9) 0%, rgba(20,37,43,0.78) 32%, rgba(20,37,43,0.42) 55%, rgba(20,37,43,0.18) 72%, rgba(13,26,31,0.2) 100%)',
+            }}
+            aria-hidden
+          />
+          {/* Mobile vertical deepen for copy over portrait midtones */}
+          <div
+            className="absolute inset-0 lg:hidden"
+            style={{
+              background:
+                'linear-gradient(180deg, rgba(13,26,31,0.35) 0%, rgba(20,37,43,0.28) 28%, rgba(13,26,31,0.72) 52%, rgba(13,26,31,0.9) 72%, rgba(13,26,31,0.97) 100%)',
+            }}
+            aria-hidden
+          />
+          <div
+            className="absolute inset-0 opacity-[0.12]"
+            style={{
+              backgroundImage:
+                'radial-gradient(circle at 1px 1px, rgba(232,240,236,0.5) 1px, transparent 0)',
+              backgroundSize: '22px 22px',
             }}
             aria-hidden
           />
         </div>
 
-        {/* Desktop atmosphere behind the split composition */}
+        {/* Portrait plane — viewport-edge flush, soft left veil into atmosphere */}
         <div
-          className="absolute inset-0 hidden lg:block"
+          className="pointer-events-none absolute inset-y-0 right-0 w-[min(58vw,34rem)] sm:w-[min(48vw,36rem)] lg:w-[min(48vw,42rem)]"
+          style={{
+            WebkitMaskImage:
+              'linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.35) 14%, rgba(0,0,0,0.85) 34%, #000 52%)',
+            maskImage:
+              'linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.35) 14%, rgba(0,0,0,0.85) 34%, #000 52%)',
+          }}
+        >
+          <img
+            src="/images/portrait.jpeg"
+            alt="Portrait de Hilarry Harris"
+            className="animate-veil h-full w-full object-cover object-[center_12%]"
+          />
+        </div>
+
+        {/* Top scrim so nav stays readable over light portrait wall */}
+        <div
+          className="pointer-events-none absolute inset-x-0 top-0 z-[15] h-28"
           style={{
             background:
-              'radial-gradient(ellipse 80% 60% at 15% 80%, rgba(31,111,91,0.28), transparent 55%), linear-gradient(160deg, #0d1a1f 0%, #14252b 45%, #1a3038 100%)',
-          }}
-          aria-hidden
-        />
-        <div
-          className="absolute inset-0 hidden opacity-[0.14] lg:block"
-          style={{
-            backgroundImage:
-              'radial-gradient(circle at 1px 1px, rgba(232,240,236,0.45) 1px, transparent 0)',
-            backgroundSize: '22px 22px',
+              'linear-gradient(180deg, rgba(13,26,31,0.72) 0%, rgba(13,26,31,0.28) 55%, transparent 100%)',
           }}
           aria-hidden
         />
 
-        <div className="relative z-10 mx-auto grid min-h-svh max-w-6xl lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)]">
-          <div className="flex flex-col justify-end px-5 pb-12 pt-28 sm:px-8 sm:pb-20 lg:pb-24">
+        <div className="relative z-10 mx-auto flex min-h-svh max-w-6xl flex-col justify-end px-5 pb-12 pt-28 sm:px-8 sm:pb-20 lg:pb-24">
+          <div className="max-w-xl lg:max-w-2xl">
             <p className="animate-fade text-xs uppercase tracking-[0.28em] text-sand sm:text-sm">
               Andrimamitiana Hilarry Harris
             </p>
@@ -90,19 +116,6 @@ export function Home() {
                 </Link>
               ))}
             </nav>
-          </div>
-
-          {/* Desktop: dominant portrait plane — edge flush, no card chrome */}
-          <div className="relative hidden min-h-svh w-full lg:block">
-            <img
-              src="/images/portrait.jpeg"
-              alt="Portrait de Hilarry Harris"
-              className="animate-drift absolute inset-0 h-full w-full object-cover object-[center_12%]"
-            />
-            <div
-              className="pointer-events-none absolute inset-y-0 left-0 w-[42%] bg-gradient-to-r from-ink via-ink/45 to-transparent"
-              aria-hidden
-            />
           </div>
         </div>
       </section>
