@@ -1,3 +1,5 @@
+import { publicUrl } from '../lib/publicUrl'
+
 /**
  * Légendes de la galerie Photos.
  *
@@ -29,7 +31,7 @@ export type Photo = {
 export const photos: Photo[] = [
   {
     id: 'difsol-poster',
-    src: '/images/difsol.jpeg',
+    src: publicUrl('images/difsol.jpeg'),
     alt: 'Hilarry Harris devant son poster scientifique lors d’une journée DIFsol',
     // ÉDITABLE — date exacte inconnue (pas d’EXIF)
     date: 'À préciser',
@@ -41,7 +43,7 @@ export const photos: Photo[] = [
   },
   {
     id: 'materiaux-2022',
-    src: '/images/materiaux.jpg',
+    src: publicUrl('images/materiaux.jpg'),
     alt: 'Hilarry Harris devant son poster au congrès Matériaux 2022 à Lille',
     // ÉDITABLE — badge « MATÉRIAUX 2022 · LILLE » ; date jour/mois à préciser
     date: '2022',
@@ -52,7 +54,7 @@ export const photos: Photo[] = [
   },
   {
     id: 'bremen-iwt',
-    src: '/images/bremen.jpeg',
+    src: publicUrl('images/bremen.jpeg'),
     alt: 'Photo de groupe devant le Leibniz-IWT à Brême',
     // ÉDITABLE — date exacte inconnue (pas d’EXIF exploitable)
     date: 'À préciser',
@@ -63,7 +65,7 @@ export const photos: Photo[] = [
   },
   {
     id: 'portrait-pro',
-    src: '/images/portrait.jpeg',
+    src: publicUrl('images/portrait.jpeg'),
     alt: 'Portrait professionnel de Hilarry Harris',
     // ÉDITABLE — date exacte inconnue (pas d’EXIF)
     date: 'À préciser',
