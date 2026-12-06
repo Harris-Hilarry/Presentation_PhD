@@ -21,38 +21,49 @@ const destinations = [
 export function Home() {
   return (
     <>
-      <section className="relative min-h-svh overflow-hidden">
-        <div className="absolute inset-0">
+      <section className="relative min-h-svh overflow-hidden bg-ink">
+        {/* Mobile: portrait as full-bleed visual plane */}
+        <div className="absolute inset-0 lg:hidden">
           <img
-            src="/images/hero.jpg"
+            src="/images/portrait.jpeg"
             alt=""
-            className="animate-drift h-full w-full object-cover"
+            className="animate-drift h-full w-full object-cover object-[center_12%]"
           />
           <div
             className="absolute inset-0"
             style={{
               background:
-                'linear-gradient(105deg, rgba(20,37,43,0.88) 0%, rgba(20,37,43,0.72) 42%, rgba(20,37,43,0.35) 100%)',
-            }}
-            aria-hidden
-          />
-          <div
-            className="absolute inset-0 opacity-[0.18]"
-            style={{
-              backgroundImage:
-                'radial-gradient(circle at 1px 1px, rgba(232,240,236,0.45) 1px, transparent 0)',
-              backgroundSize: '22px 22px',
+                'linear-gradient(180deg, rgba(13,26,31,0.55) 0%, rgba(20,37,43,0.45) 38%, rgba(20,37,43,0.92) 72%, rgba(13,26,31,0.98) 100%)',
             }}
             aria-hidden
           />
         </div>
 
-        <div className="relative z-10 mx-auto flex min-h-svh max-w-6xl flex-col justify-end px-5 pb-14 pt-28 sm:px-8 sm:pb-20">
-          <div className="max-w-2xl">
+        {/* Desktop atmosphere behind the split composition */}
+        <div
+          className="absolute inset-0 hidden lg:block"
+          style={{
+            background:
+              'radial-gradient(ellipse 80% 60% at 15% 80%, rgba(31,111,91,0.28), transparent 55%), linear-gradient(160deg, #0d1a1f 0%, #14252b 45%, #1a3038 100%)',
+          }}
+          aria-hidden
+        />
+        <div
+          className="absolute inset-0 hidden opacity-[0.14] lg:block"
+          style={{
+            backgroundImage:
+              'radial-gradient(circle at 1px 1px, rgba(232,240,236,0.45) 1px, transparent 0)',
+            backgroundSize: '22px 22px',
+          }}
+          aria-hidden
+        />
+
+        <div className="relative z-10 mx-auto grid min-h-svh max-w-6xl lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)]">
+          <div className="flex flex-col justify-end px-5 pb-12 pt-28 sm:px-8 sm:pb-20 lg:pb-24">
             <p className="animate-fade text-xs uppercase tracking-[0.28em] text-sand sm:text-sm">
               Andrimamitiana Hilarry Harris
             </p>
-            <h1 className="animate-rise delay-1 mt-4 font-display text-[clamp(2.75rem,8vw,5.5rem)] font-semibold leading-[0.95] tracking-tight text-paper">
+            <h1 className="animate-rise delay-1 mt-4 font-display text-[clamp(2.75rem,8vw,5.25rem)] font-semibold leading-[0.95] tracking-tight text-paper">
               Hilarry Harris
             </h1>
             <p className="animate-rise delay-2 mt-6 max-w-lg text-base leading-relaxed text-paper/80 sm:text-lg">
@@ -79,6 +90,19 @@ export function Home() {
                 </Link>
               ))}
             </nav>
+          </div>
+
+          {/* Desktop: dominant portrait plane — edge flush, no card chrome */}
+          <div className="relative hidden min-h-svh w-full lg:block">
+            <img
+              src="/images/portrait.jpeg"
+              alt="Portrait de Hilarry Harris"
+              className="animate-drift absolute inset-0 h-full w-full object-cover object-[center_12%]"
+            />
+            <div
+              className="pointer-events-none absolute inset-y-0 left-0 w-[42%] bg-gradient-to-r from-ink via-ink/45 to-transparent"
+              aria-hidden
+            />
           </div>
         </div>
       </section>
